@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nikhil Rajiv · Portfolio
 
-## Getting Started
+My portfolio, built as a small 2D block world you can walk through.
 
-First, run the development server:
+**Live:** [nikz055.github.io](https://nikz055.github.io) · **Recruiter mode:** [nikz055.github.io/?mode=recruiter](https://nikz055.github.io/?mode=recruiter)
+
+## What's inside
+
+Eight stations, each holding one part of the portfolio:
+
+| Station | Content |
+|---|---|
+| Spawn | Welcome, controls and fast travel |
+| Character sheet | About me, attributes and interests |
+| Library | Education, publications and certificates |
+| Quest board | Experience and leadership |
+| Treasure vault | Projects |
+| Crafting table | Skills |
+| Mine | LeetCode stats and a mini-game |
+| Mailbox | Contact |
+
+There's also a terminal (press `` ` ``), nine achievements to find, a day/night switch and optional sound. If you'd rather skip the game, **Recruiter mode** shows everything on one plain, printable page.
+
+## Controls
+
+Arrow keys or scroll to walk, `Space` to jump, `E` to open a building. Click blocks to break them and right-click to place them. On phones, use the on-screen buttons and tap a building to open it.
+
+## Run it locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Editing content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All text, projects, links and skills live in [`src/data/portfolio.ts`](src/data/portfolio.ts). The world, the terminal and Recruiter mode all read from that one file. To show a photo on the Character sheet and in Recruiter mode, add it as `public/me.jpg`.
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+The site is a static Next.js export. Every push to `main` builds it and deploys it to GitHub Pages through [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Built with
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js, React, TypeScript and Tailwind CSS. The world is drawn on a canvas, and every block texture and sound is generated in code, so there are no image or audio files.
