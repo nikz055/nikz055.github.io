@@ -6,7 +6,7 @@ import {
   MapPin, Printer, Sparkles, Users, Wrench,
 } from "lucide-react";
 import {
-  about, certifications, education, highlights, profile, projects, publications, quests, skills,
+  about, certifications, education, profile, projects, publications, quests, skills,
 } from "@/data/portfolio";
 
 // Plain, printable résumé view of the same content, ordered the way recruiters scan:
@@ -67,16 +67,6 @@ export default function RecruiterView({ onExit }: { onExit?: () => void }) {
             <ContactLink href={profile.links.github} icon={<Github size={16} />} label={`github.com/${profile.handle}`} />
           </nav>
         </header>
-
-        {/* Headline results */}
-        <section aria-label="Highlights" className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {highlights.map((h) => (
-            <div key={h.label} className="card p-4 print:shadow-none">
-              <div className="text-2xl font-bold text-emerald-700 sm:text-3xl">{h.value}</div>
-              <p className="mt-1 text-[13px] leading-snug text-slate-500">{h.label}</p>
-            </div>
-          ))}
-        </section>
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_320px] print:block">
           {/* Main column */}

@@ -9,9 +9,9 @@ export const profile = {
   name: "Nikhil Rajiv",
   handle: "nikz055",
   title: "Computer Vision Engineer · LLM Engineer · Edge AI Engineer",
-  tagline: "I build vision and language models and make them fast enough for edge devices.",
+  tagline: "Curious by nature. Engineer by choice. Builder by instinct.",
   // Motivation line shown under the name on the title screen.
-  motto: "Small machines. Big ideas. Open to all.",
+  motto: "Forever curious about what lies beyond the known.",
   location: "Coimbatore, India",
   // Shown as two lines: the status, then the roles.
   status: "Open to work",
@@ -126,14 +126,6 @@ export const quests = [
   },
 ];
 
-// Headline results for the Recruiter mode summary strip.
-export const highlights = [
-  { value: "−42%", label: "time to first word for an image-captioning VLM on a Jetson Nano 2 GB" },
-  { value: "96%", label: "of caption quality kept after cutting the encoder's visual tokens 4×" },
-  { value: "−74%", label: "battery durability test time with early-failure prediction" },
-  { value: "−80%", label: "battery-data processing time in a production web platform" },
-];
-
 export type Rarity = "legendary" | "epic" | "rare" | "uncommon";
 export const rarityColor: Record<Rarity, string> = {
   legendary: "#ffaa00",
@@ -175,6 +167,26 @@ export const projects: Project[] = [
     links: [{ label: "Project page", href: "https://aie25014-website.vercel.app/" }],
   },
   {
+    id: "taxsaathi",
+    title: "Tax Saathi",
+    short: "Offline GST invoice processing for CA firms",
+    rarity: "epic",
+    icon: "gold",
+    period: "Dec 2026",
+    tech: ["Java 21", "Spring Boot", "React", "PostgreSQL", "Ollama"],
+    description:
+      "Turns a month of supplier PDF invoices into a checked GST purchase register, on one computer, so client invoices are never uploaded. A 3 to 4 billion parameter model in Ollama reads each invoice. Java rules then check its answer against the PDF text and GST arithmetic, and anything that fails goes to a person.",
+    stats: [
+      "0 wrong GST values in invoices marked clean, across 3 local models (first benchmark, 7 real invoices)",
+      "63 of 63 key fields read correctly with qwen3.5:4b",
+      "291 tests, including an upload-to-Excel run in containers with no network",
+    ],
+    links: [
+      { label: "Demo", href: "https://cdn.jsdelivr.net/gh/nikz055/Tax-Saathi@main/docs/media/demo.mp4" },
+      { label: "GitHub", href: gh("Tax-Saathi") },
+    ],
+  },
+  {
     id: "battery",
     title: "Early-Life Battery Failure Prediction",
     short: "Interpretable predictive maintenance for Li-ion cells",
@@ -193,6 +205,23 @@ export const projects: Project[] = [
       { label: "Dashboard", href: "https://nikz055.github.io/Interpretable-Hybrid-Ensemble-for-Battery-RUL-Prediction/" },
       { label: "GitHub", href: gh("Interpretable-Hybrid-Ensemble-for-Battery-RUL-Prediction") },
     ],
+  },
+  {
+    id: "tripagent",
+    title: "Trip-Planning Agent",
+    short: "An LLM trip planner whose plans are checked before you see them",
+    rarity: "rare",
+    icon: "iron",
+    period: "Oct 2026",
+    tech: ["Python", "FastAPI", "Pydantic", "Supabase", "pytest"],
+    description:
+      "Turns a one-sentence request into a day-by-day city itinerary with flights, a hotel, activities and travel time between stops. The model proposes the plan, and a Python state machine checks it before the traveller sees it. A plan that fails gets one repair attempt, and if problems remain it is shown as partial, with the problems listed.",
+    stats: [
+      "9 deterministic checks on every plan, including opening hours, travel time and budget",
+      "Every flight, hotel and place must trace back to a stored search result",
+      "Survives restarts: idempotent actions and one planning run per trip, enforced in Postgres",
+    ],
+    links: [{ label: "GitHub", href: gh("Trip-Planning-Agent") }],
   },
   {
     id: "medanomnet",
