@@ -86,7 +86,7 @@ function SpawnPanel() {
       <SectionTitle>In a hurry?</SectionTitle>
       <div className="flex flex-wrap gap-2">
         <button className="mc-btn px-3 py-2 font-pixel text-sm" onClick={() => { closePanel(); setRecruiter(true); }}>📄 Recruiter mode</button>
-        <a className="mc-btn px-3 py-2 font-pixel text-sm" href={profile.links.resume} target="_blank" rel="noreferrer">⬇ Résumé PDF</a>
+        <a className="mc-btn px-3 py-2 font-pixel text-sm" href={profile.links.resume} target="_blank" rel="noreferrer">⬇ Resume PDF</a>
         <button className="mc-btn px-3 py-2 font-pixel text-sm" onClick={() => { closePanel(); setTerminalOpen(true); }}>&gt;_ Terminal</button>
       </div>
     </div>
@@ -402,7 +402,7 @@ function MailboxPanel() {
           { label: "LinkedIn", value: "in/nikhil-rajiv", href: profile.links.linkedin, icon: "book" },
           { label: "GitHub", value: `@${profile.handle}`, href: profile.links.github, icon: "crafting" },
           { label: "LeetCode", value: "nikhilrajiv580", href: profile.links.leetcode, icon: "gold" },
-          { label: "Résumé", value: "PDF on Google Drive", href: profile.links.resume, icon: "questboard" },
+          { label: "Resume", value: "PDF on Google Drive", href: profile.links.resume, icon: "questboard" },
         ].map((l) => (
           <a key={l.label} href={l.href} target="_blank" rel="noreferrer" className="slot flex items-center gap-3 p-3 hover:brightness-110">
             <Icon name={l.icon} size={28} />

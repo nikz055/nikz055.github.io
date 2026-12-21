@@ -28,7 +28,7 @@ export default function RecruiterView({ onExit }: { onExit?: () => void }) {
           <span className="ml-1 hidden text-slate-400 md:inline">Recruiter mode · everything on one page</span>
           <div className="ml-auto flex gap-2">
             <button onClick={() => window.print()} className="btn-ghost"><Printer size={16} /> <span className="hidden sm:inline">Print</span></button>
-            <a href={profile.links.resume} target="_blank" rel="noreferrer" className="btn-primary"><FileDown size={16} /> Résumé</a>
+            <a href={profile.links.resume} target="_blank" rel="noreferrer" className="btn-primary"><FileDown size={16} /> Resume</a>
           </div>
         </div>
         {/* Jump links on phones, where the sidebar ends up far below */}

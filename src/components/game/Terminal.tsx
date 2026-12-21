@@ -123,7 +123,7 @@ export default function Terminal() {
         break;
       case "resume":
         window.open(profile.links.resume, "_blank", "noopener");
-        out("opening résumé in a new tab…", "ok");
+        out("opening resume in a new tab…", "ok");
         break;
       case "contact":
         out(fileContent("contact.txt")!);

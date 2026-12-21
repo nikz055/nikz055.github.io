@@ -21,7 +21,7 @@ export const profile = {
     github: `https://github.com/${GITHUB_USER}`,
     linkedin: "https://www.linkedin.com/in/nikhil-rajiv/",
     leetcode: "https://leetcode.com/u/nikhilrajiv580/",
-    resume: "https://drive.google.com/file/d/15GNbJBs-8o0iWIKVWoKgCjJe9EHYVHpy/view?usp=sharing",
+    resume: "https://drive.google.com/file/d/1xdkAR1LXBSYOex7-uUTQ4zT6XcFYSqGY/view?usp=sharing",
   },
 };
 
