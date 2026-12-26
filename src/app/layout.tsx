@@ -8,12 +8,12 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-ui" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nikz055.github.io"),
-  title: "Nikhil Rajiv | Computer Vision Engineer · LLM Engineer · Edge AI Engineer",
+  title: "Nikhil Rajiv | Software Engineer · AI Engineer",
   description:
-    "Portfolio of Nikhil Rajiv, M.Tech AI student and Computer Vision / LLM / Edge AI Engineer who makes vision and language models fast enough for edge devices. Explore it as a blocky pixel world, or switch to Recruiter mode.",
+    "Portfolio of Nikhil Rajiv, a software engineer who builds with AI. Walk through it as a pixel world, or open Recruiter mode to see the same content on one page.",
   openGraph: {
     title: "Nikhil Rajiv · explore my portfolio as a pixel world",
-    description: "Computer Vision Engineer · LLM Engineer · Edge AI Engineer.",
+    description: "Software Engineer · AI Engineer.",
     url: "https://nikz055.github.io",
     type: "website",
   },

@@ -36,7 +36,7 @@ const NEOFETCH = (unlocked: number) => [
   "   ▄▄▄▄▄▄▄     nikhil@world",
   "  █ ▀▄▄▀ █    ─────────────",
   "  █▄▄▄▄▄▄█    World:   nikhil.world (blocky, 2D)",
-  "   ▀▀  ▀▀     Host:    M.Tech AI, Amrita Coimbatore",
+  "   ▀▀  ▀▀     Host:    Coimbatore, India",
   "              Kernel:  PyTorch",
   "              Shell:   zsh + curiosity",
   "              GPU:     Jetson Nano 2 GB (it's enough)",

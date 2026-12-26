@@ -8,14 +8,14 @@ const gh = (repo: string) => `https://github.com/${GITHUB_USER}/${repo}`;
 export const profile = {
   name: "Nikhil Rajiv",
   handle: "nikz055",
-  title: "Computer Vision Engineer · LLM Engineer · Edge AI Engineer",
+  title: "Software Engineer · AI Engineer",
   tagline: "Curious by nature. Engineer by choice. Builder by instinct.",
   // Motivation line shown under the name on the title screen.
   motto: "Forever curious about what lies beyond the known.",
   location: "Coimbatore, India",
   // Shown as two lines: the status, then the roles.
   status: "Open to work",
-  roles: "Computer Vision, LLM and Edge AI Engineer roles",
+  roles: "Software Engineer and AI Engineer roles",
   email: "nikhilrajiv580@gmail.com",
   links: {
     github: `https://github.com/${GITHUB_USER}`,
@@ -50,7 +50,7 @@ export const education = [
     degree: "M.Tech in Artificial Intelligence",
     institution: "Amrita Vishwa Vidyapeetham, Coimbatore",
     period: "2025 – 2027 (expected)",
-    details: "Machine Learning, Deep Learning, Explainable AI, Probabilistic Graphical Models. Dissertation: SmolEdgeVLM.",
+    details: "Machine Learning, Deep Learning, Explainable AI, Probabilistic Graphical Models.",
   },
   {
     degree: "B.Tech in Electronics and Computer Engineering",
@@ -89,7 +89,7 @@ export const quests = [
   {
     kind: "Main quest",
     category: "research" as QuestCategory,
-    title: "M.Tech dissertation: SmolEdgeVLM",
+    title: "SmolEdgeVLM",
     org: "Amrita Vishwa Vidyapeetham",
     period: "Jul 2026 – Present",
     status: "active" as QuestStatus,
@@ -155,7 +155,7 @@ export const projects: Project[] = [
     short: "Low-latency image captioning on a 2 GB edge device",
     rarity: "legendary",
     icon: "diamond",
-    period: "M.Tech dissertation · Jul 2026 – Present",
+    period: "Jul 2026 – Present",
     tech: ["PyTorch", "Hugging Face", "LoRA", "Jetson Nano 2 GB"],
     description:
       "Profiling showed 70% of a SigLIP + SmolLM2 captioner's first-token latency is the vision encoder. SmolEdgeVLM merges visual tokens inside the encoder (1,024 → 256), then repairs the merged features with a 0.30 M-parameter module trained without captions.",
@@ -187,6 +187,48 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "rishtavaani",
+    title: "Rishta Vaani",
+    short: "A family chat where everyone uses their own language",
+    rarity: "epic",
+    icon: "mailbox",
+    period: "Dec 2026 – Present",
+    tech: ["Python", "FastAPI", "WebSockets", "PostgreSQL", "Sarvam AI"],
+    description:
+      "For families where the kids speak English and the grandparents don't. Everyone talks or types in their own language and gets each message in theirs, as text and voice. Rules keep family words and respect intact, and every translation is checked for medicines, numbers and \"don't\" before it is trusted.",
+    stats: [
+      "52 of 60 test lines passed every check, against 26 of 60 for plain translation (lines written for the test, Hindi and English)",
+      "11 languages, with voice in and voice out",
+      "About ₹0.10 for a short message",
+    ],
+    status: "In progress",
+    links: [
+      { label: "Live app", href: "https://rishta-vaani.onrender.com" },
+      { label: "Demo", href: "https://youtu.be/j7TcyL2UI4Q" },
+      { label: "GitHub", href: gh("Rishta-Vaani") },
+    ],
+  },
+  {
+    id: "diediff",
+    title: "DieDiff",
+    short: "PCB defect inspection against a defect-free reference board",
+    rarity: "epic",
+    icon: "glass",
+    period: "Dec 2026",
+    tech: ["C++17", "OpenCV", "CMake"],
+    description:
+      "Compares a circuit board with a good one and boxes every possible defect, using classical image processing only. Aligning the board tile by tile, instead of as one image, is what lets it catch the small defects.",
+    stats: [
+      "Finds 97.2% of labelled defects on the 500 DeepPCB test boards, at 87.1% precision",
+      "Tile alignment raised F1 from 0.864 to 0.918",
+      "23 ms per board on one CPU thread",
+    ],
+    links: [
+      { label: "Project page", href: "https://nikz055.github.io/DieDiff-Reference-Based-PCB-Defect-Inspection/" },
+      { label: "GitHub", href: gh("DieDiff-Reference-Based-PCB-Defect-Inspection") },
+    ],
+  },
+  {
     id: "battery",
     title: "Early-Life Battery Failure Prediction",
     short: "Interpretable predictive maintenance for Li-ion cells",
@@ -204,6 +246,44 @@ export const projects: Project[] = [
     links: [
       { label: "Dashboard", href: "https://nikz055.github.io/Interpretable-Hybrid-Ensemble-for-Battery-RUL-Prediction/" },
       { label: "GitHub", href: gh("Interpretable-Hybrid-Ensemble-for-Battery-RUL-Prediction") },
+    ],
+  },
+  {
+    id: "pramaan",
+    title: "Pramaan",
+    short: "Answers from research papers, with the figure to prove it",
+    rarity: "rare",
+    icon: "book",
+    period: "Dec 2026 – Present",
+    tech: ["Python", "Transformers", "Patram 1.5 (7B VLM)", "BM25", "IndicTrans2"],
+    description:
+      "Ask a question across many research papers and get the answer with the figure or table it came from. If the papers don't have the answer, it says so. Questions are meant to work in English, Hindi and Malayalam. Being built for BharatGen's Patram Innovision hackathon.",
+    stats: [
+      "Searches 1,115 figures and tables from 118 papers",
+      "Caption-only search finds the right figure in the top 5 for 73% of questions; this is the baseline to beat",
+      "The 7B document model runs on Kaggle's free GPUs",
+    ],
+    status: "In progress",
+    links: [{ label: "GitHub", href: gh("Pramaan") }],
+  },
+  {
+    id: "pehlacall",
+    title: "Pehla Call",
+    short: "Turns a pile of resumes into a call list, with evidence",
+    rarity: "rare",
+    icon: "questboard",
+    period: "Dec 2026",
+    tech: ["Next.js", "TypeScript", "SQLite", "Gemini"],
+    description:
+      "Tells a recruiter who to call first, why, and what to ask. The model only finds evidence in each resume. Code checks that every quote is really there and decides the order, and names and personal details are hidden from the model first.",
+    stats: [
+      "14 of 14 sample candidates placed in the right list, five runs in a row (fictional resumes)",
+      "Reads 14 resumes in 14 to 17 seconds",
+      "Every verdict is backed by a quote highlighted in the resume",
+    ],
+    links: [
+      { label: "Live app", href: "https://pehla-call.vercel.app" },
+      { label: "GitHub", href: gh("Pehla-Call") },
     ],
   },
   {
@@ -235,6 +315,23 @@ export const projects: Project[] = [
       "A hybrid model: ResNet50 with a CNN head for disease classification, plus an SSIM-based autoencoder for anomaly detection, trained on MRI, CT and X-ray scans.",
     stats: ["95.25% accuracy", "Only 234 K parameters", "Lightweight and explainable"],
     links: [],
+  },
+  {
+    id: "tracefix",
+    title: "TraceFix",
+    short: "An agent that finds the root cause of failures in a payment system",
+    rarity: "uncommon",
+    icon: "lantern",
+    period: "Dec 2026 – Present",
+    tech: ["Java 21", "Spring Boot", "PostgreSQL", "OpenTelemetry", "Docker"],
+    description:
+      "Faults are injected into a demo payment platform on purpose, so every incident has a known cause to measure the agent against. The platform is built. The agent that investigates it comes next.",
+    stats: [
+      "Five services process simulated payments, and each request is traced through all of them",
+      "A repeated request never charges twice; the database enforces it",
+    ],
+    status: "In progress",
+    links: [{ label: "GitHub", href: gh("TraceFix") }],
   },
 ];
 
