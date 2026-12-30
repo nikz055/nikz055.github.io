@@ -182,7 +182,7 @@ export const projects: Project[] = [
       "291 tests, including an upload-to-Excel run in containers with no network",
     ],
     links: [
-      { label: "Demo", href: "https://cdn.jsdelivr.net/gh/nikz055/Tax-Saathi@main/docs/media/demo.mp4" },
+      { label: "Demo", href: "https://youtu.be/ClWYG6mvkeA" },
       { label: "GitHub", href: gh("Tax-Saathi") },
     ],
   },
@@ -263,7 +263,10 @@ export const projects: Project[] = [
       "Searches 1,115 figures and tables from 118 papers",
       "Finds figures almost as well in Hindi (85%) and Malayalam (84%), tested on machine-translated questions",
     ],
-    links: [{ label: "GitHub", href: gh("Pramaan") }],
+    links: [
+      { label: "Demo", href: "https://youtu.be/o1tAnMlXAGo" },
+      { label: "GitHub", href: gh("Pramaan") },
+    ],
   },
   {
     id: "pehlacall",
