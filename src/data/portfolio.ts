@@ -254,16 +254,15 @@ export const projects: Project[] = [
     short: "Answers from research papers, with the figure to prove it",
     rarity: "rare",
     icon: "book",
-    period: "Dec 2026 – Present",
+    period: "Dec 2026",
     tech: ["Python", "Transformers", "Patram 1.5 (7B VLM)", "BM25", "IndicTrans2"],
     description:
-      "Ask a question across many research papers and get the answer with the figure or table it came from. If the papers don't have the answer, it says so. Questions are meant to work in English, Hindi and Malayalam. Being built for BharatGen's Patram Innovision hackathon.",
+      "Ask a question across many research papers and get the answer with the figure or table it came from. If the papers don't have the answer, it says so. Questions can be in English, Hindi or Malayalam. Built for BharatGen's Patram Innovision hackathon.",
     stats: [
+      "The right figure is in the top 5 for 87% of 547 test questions, up from 73% when searching captions alone",
       "Searches 1,115 figures and tables from 118 papers",
-      "Caption-only search finds the right figure in the top 5 for 73% of questions; this is the baseline to beat",
-      "The 7B document model runs on Kaggle's free GPUs",
+      "Finds figures almost as well in Hindi (85%) and Malayalam (84%), tested on machine-translated questions",
     ],
-    status: "In progress",
     links: [{ label: "GitHub", href: gh("Pramaan") }],
   },
   {
