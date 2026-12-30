@@ -164,7 +164,7 @@ export const projects: Project[] = [
       "Vision-encoder time −55 to 60% inside 4 released SmolVLM models, training only the restoration module",
       "1.011 CIDEr with LoRA against 7 compact VLMs on the Jetson, beating 6 of them",
     ],
-    links: [{ label: "Project page", href: "https://aie25014-website.vercel.app/" }],
+    links: [],
   },
   {
     id: "taxsaathi",
