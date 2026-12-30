@@ -283,6 +283,7 @@ export const projects: Project[] = [
     ],
     links: [
       { label: "Live app", href: "https://pehla-call.vercel.app" },
+      { label: "Demo", href: "https://youtu.be/DjZY9T2cFHE" },
       { label: "GitHub", href: gh("Pehla-Call") },
     ],
   },
