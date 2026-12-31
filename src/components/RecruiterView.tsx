@@ -10,9 +10,11 @@ import {
 } from "@/data/portfolio";
 
 // Plain, printable résumé view of the same content, ordered the way recruiters scan:
-// who + contact → headline results → projects → experience → supporting details.
+// who + contact → about → projects → experience → supporting details.
 export default function RecruiterView({ onExit }: { onExit?: () => void }) {
   const work = quests.filter((q) => q.category === "work");
+  const featured = projects.filter((p) => p.featured);
+  const more = projects.filter((p) => !p.featured);
   const leadership = quests.filter((q) => q.category === "leadership");
 
   return (
@@ -77,7 +79,7 @@ export default function RecruiterView({ onExit }: { onExit?: () => void }) {
 
             <Section id="projects" title="Projects" icon={<FlaskConical size={18} />}>
               <div className="space-y-4">
-                {projects.map((p, i) => (
+                {featured.map((p, i) => (
                   <article key={p.id} className={`rounded-xl border p-4 sm:p-5 print:break-inside-avoid ${i === 0 ? "border-emerald-200 bg-emerald-50/40" : "border-slate-200"}`}>
                     <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-1">
                       <div>
@@ -106,6 +108,25 @@ export default function RecruiterView({ onExit }: { onExit?: () => void }) {
                   </article>
                 ))}
               </div>
+              <h3 className="mb-1 mt-6 text-xs font-semibold uppercase tracking-wider text-slate-400">More projects</h3>
+              <ul className="divide-y divide-slate-200">
+                {more.map((p) => (
+                  <li key={p.id} className="flex flex-col gap-2 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4 print:break-inside-avoid">
+                    <div className="min-w-0">
+                      <span className="font-semibold text-slate-900">{p.title}</span>
+                      {p.status && <span className="chip ml-2">{p.status}</span>}
+                      <p className="text-sm text-slate-500">{p.short}</p>
+                    </div>
+                    {p.links.length > 0 && (
+                      <div className="flex shrink-0 flex-wrap gap-2">
+                        {p.links.map((l) => (
+                          <a key={l.href} href={l.href} target="_blank" rel="noreferrer" className="link-btn">{l.label} <ExternalLink size={13} /></a>
+                        ))}
+                      </div>
+                    )}
+                  </li>
+                ))}
+              </ul>
             </Section>
 
             <Section id="experience" title="Experience" icon={<Briefcase size={18} />}>

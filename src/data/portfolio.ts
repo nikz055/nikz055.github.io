@@ -27,20 +27,9 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    "Hi, I'm Nikhil. Ever since I started building with AI, one question has stayed with me: how do we get machines to see the way we do? It's behind most of my work in computer vision and vision-language models, and more recently in small language models.",
-    "The part I enjoy most is getting those models off the server and onto something small, like a phone or a Jetson board. I'd also like them to be open source, so anyone can pick them up and build on them.",
-    "Next, I want to take this into robotics. A robot can't do anything useful until it understands what it sees, which is the problem I enjoy most. My background in electronics pulls me in the same direction, towards models that run on edge devices.",
-  ],
-  // Character-sheet attributes. Placeholder values: edit to taste.
-  stats: [
-    { label: "Computer Vision", value: 9 },
-    { label: "Vision-Language Models", value: 9 },
-    { label: "Machine Learning", value: 9 },
-    { label: "Deep Learning", value: 9 },
-    { label: "Small Language Models", value: 8 },
-    { label: "Edge Deployment", value: 8 },
-    { label: "Data Analysis", value: 8 },
-    { label: "Web Development", value: 6 },
+    "Hi, I'm Nikhil. I'm a software engineer who builds with AI. Right now I'm working on putting local, open-weight models into software products.",
+    "Tax Saathi is the clearest example. A small model reads the invoices on the office computer, ordinary code checks what it read, and a person makes the final call.",
+    "I came to this through computer vision, and I still enjoy getting a model to run on something as small as a Jetson board. My first degree was in electronics and computer engineering, so I like working close to the hardware. I'd like to try robotics next.",
   ],
   traits: ["Computer vision", "Vision-language models", "On-device AI", "Robotics", "Open source"],
 };
@@ -146,11 +135,13 @@ export type Project = {
   stats: string[];
   links: { label: string; href: string }[];
   status?: string;
+  featured?: boolean; // full card in Recruiter mode; the rest are one-line entries
 };
 
 export const projects: Project[] = [
   {
     id: "smoledgevlm",
+    featured: true,
     title: "SmolEdgeVLM",
     short: "Low-latency image captioning on a 2 GB edge device",
     rarity: "legendary",
@@ -168,6 +159,7 @@ export const projects: Project[] = [
   },
   {
     id: "taxsaathi",
+    featured: true,
     title: "Tax Saathi",
     short: "Offline GST invoice processing for CA firms",
     rarity: "epic",
@@ -188,6 +180,7 @@ export const projects: Project[] = [
   },
   {
     id: "rishtavaani",
+    featured: true,
     title: "Rishta Vaani",
     short: "A family chat where everyone uses their own language",
     rarity: "epic",
@@ -250,6 +243,7 @@ export const projects: Project[] = [
   },
   {
     id: "pramaan",
+    featured: true,
     title: "Pramaan",
     short: "Answers from research papers, with the figure to prove it",
     rarity: "rare",
@@ -270,6 +264,7 @@ export const projects: Project[] = [
   },
   {
     id: "pehlacall",
+    featured: true,
     title: "Pehla Call",
     short: "Turns a pile of resumes into a call list, with evidence",
     rarity: "rare",
