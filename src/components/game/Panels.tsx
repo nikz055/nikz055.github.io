@@ -101,7 +101,7 @@ function AboutPanel() {
         <Avatar />
         <div className="slot space-y-1 p-3 text-sm">
           <div><span className="opacity-70">Name</span> <b>{profile.name}</b></div>
-          <div><span className="opacity-70">Class</span> AI Engineer</div>
+          <div><span className="opacity-70">Class</span> Software Engineer</div>
           <div><span className="opacity-70">Guild</span> Amrita, Coimbatore</div>
           <div>
             <span className="opacity-70">Status</span> <span className="text-[var(--good)]">{profile.status}</span>
@@ -113,19 +113,6 @@ function AboutPanel() {
         {about.paragraphs.map((p, i) => (
           <p key={i} className="para mb-3 leading-relaxed">{p}</p>
         ))}
-        <SectionTitle>Attributes</SectionTitle>
-        <div className="space-y-2">
-          {about.stats.map((s) => (
-            <div key={s.label} className="grid grid-cols-[12.5rem_1fr] items-center gap-2 text-sm">
-              <span>{s.label}</span>
-              <div className="flex gap-0.5" aria-label={`${s.value} out of 10`}>
-                {Array.from({ length: 10 }, (_, i) => (
-                  <span key={i} className={`h-3.5 flex-1 border border-black/50 ${i < s.value ? "bg-[var(--xp)]" : "bg-black/25"}`} />
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
         <SectionTitle>Interests</SectionTitle>
         <div className="flex flex-wrap gap-2">
           {about.traits.map((t) => <span key={t} className="tag">{t}</span>)}
